@@ -27,3 +27,11 @@ Use the existing app signing key for the replacement. After the build, compare t
 2. Apply the guest image update using the same instance and user data. After reboot, check that the code path points to the baked APK, the UID is stable, and the briefing and shortcuts are still available.
 3. Disconnect the guest, reboot, and open the briefing. Verify the checksum and the selected Home again. Switch to stock Home in Settings, then switch back. Reopen the briefing and check the saved Home choice after one more offline reboot.
 4. Record each result and any limitation separately. Use synthetic data in shared test reports. Keep private keys, device inventories, and app backups in private storage. [Cuttlefish restart and data persistence](https://source.android.com/docs/devices/cuttlefish/restart)
+
+## Synthetic pilot result
+
+The Cuttlefish A/B update passed. The original launcher ran from user storage before the update. After the upgrade, Android loaded the higher-version copy from the product partition with the same app UID. The launcher kept both synthetic shortcuts, and the saved briefing and displayed summary hashes matched across offline reboots.
+
+Stock Home and the new launcher were both selectable in Android Settings. Each selected Home persisted through its own offline reboot. During the pilot, the guest's native Home picker stalled once and recovered after closing and reopening Android's Permission Controller.
+
+These results cover the virtual guest. Treat the physical phone's installation, boot, and recovery as separate acceptance checks.
