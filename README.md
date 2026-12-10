@@ -39,6 +39,7 @@ Branding adds frames and glyphs inside Outlands Home. Standard Android dark mode
 - [Architecture and execution boundaries](docs/ARCHITECTURE.md)
 - [PC-backed Codex setup](docs/CODEX-PC.md)
 - [Device and OS preparation](docs/DEVICE-AND-OS.md)
+- [Rehearse a built-in Home upgrade](docs/ANDROID-HOME-MIGRATION.md)
 - [Validation record and repeatable checks](docs/VALIDATION.md)
 - [Known limitations](docs/LIMITATIONS.md)
 - [Sources and attribution](docs/SOURCES.md)
