@@ -8,6 +8,19 @@ Use a disposable [Cuttlefish guest](https://source.android.com/docs/devices/cutt
 - Give the bundled APK a higher version code than the user-installed fixture. This lets the pilot distinguish running the baked APK from continuing to run the older copy in user data.
 - Keep a stock Home option available in both images. Use the guest's own signing and update chain. Preserve a copy of the starting image for repeat runs.
 
+## Prepare an APK for a presigned build import
+
+A privileged prebuilt can require uncompressed DEX and native libraries. Run [the layout helper](../scripts/prepare-apk-layout.py) before alignment and signing. The helper preserves each archive entry’s content, stores DEX and native libraries, and rejects signed input. A synthetic archive test also checked that an existing output file stays intact.
+
+```sh
+python3 scripts/prepare-apk-layout.py example-unsigned.apk example-layout.apk
+zipalign -P 16 -f 4 example-layout.apk example-aligned.apk
+apksigner sign --ks example.jks --out example-signed.apk example-aligned.apk
+apksigner verify --print-certs example-signed.apk
+```
+
+Use the existing app signing key for the replacement. After the build, compare the embedded APK byte-for-byte against the signed input and check the embedded certificate fingerprint.
+
 ## Run the upgrade with synthetic data
 
 1. Boot the starting image. Install the signed launcher as a user app, select it in **Settings → Apps → Default apps → Home app**, and save a fictional briefing and shortcuts. Record the UID, package code path, version, briefing SHA-256, visible shortcuts, and selected Home.
