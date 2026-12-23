@@ -1,5 +1,7 @@
 # OUTLANDS Dev Phone
 
+[Outlands V4.2 hiphi qualification](docs/OUTLANDS-V4.2-HIPHI.md) records the Motorola OTA build, return package and remaining hardware pilot.
+
 [Alpha 7.50 · Startup under load](docs/ALPHA-7.50-STARTUP.md) records the Settings timeouts and AppSearch comparison. Release on hold.
 
 [Alpha 7.49 · Offline Cuttlefish integration](docs/ALPHA-7.49-INTEGRATION.md) covers startup, native navigation, encrypted storage and shutdown across eight cold boots.
