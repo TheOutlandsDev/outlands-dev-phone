@@ -1,5 +1,7 @@
 # OUTLANDS Dev Phone
 
+[Outlands Home 0.42 Preview](docs/OUTLANDS-HOME-0.42-PREVIEW.md) records the side-by-side launcher and migration test.
+
 [Outlands V4.2 hiphi qualification](docs/OUTLANDS-V4.2-HIPHI.md) records the Motorola OTA build, return package and remaining hardware pilot.
 
 [Alpha 7.50 · Startup under load](docs/ALPHA-7.50-STARTUP.md) records the Settings timeouts and AppSearch comparison. Release on hold.
