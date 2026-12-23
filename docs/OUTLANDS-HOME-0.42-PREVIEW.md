@@ -12,3 +12,9 @@ Home 0.42 Preview was tested as a separate Android app alongside Home 0.40 on on
 After restart, the exported settings matched the original settings. The restore screens confirmed that the Notebook entries, Casefiles, and saved evidence were present. The Home selection made in Android Settings also persisted after restart.
 
 Both apps have their own local data. Export and restore when moving new records between them.
+
+## Release candidate 1
+
+Home 0.42 RC1 was installed over USB as an update to Preview using the same app signing identity. The pilot used one lab handset and synthetic records.
+
+After Android restarted, the synthetic Notebook note and Casefile reopened with their saved content, including the source note copied into the Casefile as evidence. Android Settings switched the default to Home 0.40 and back. Both launchers opened when Home was pressed, and the device finished with RC1 selected.
