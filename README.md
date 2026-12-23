@@ -1,5 +1,7 @@
 # OUTLANDS Dev Phone
 
+[Alpha 7.50 · Startup under load](docs/ALPHA-7.50-STARTUP.md) records the Settings timeouts and AppSearch comparison. Release on hold.
+
 [Alpha 7.49 · Offline Cuttlefish integration](docs/ALPHA-7.49-INTEGRATION.md) covers startup, native navigation, encrypted storage and shutdown across eight cold boots.
 
 An Android development console with local Termux tools, private network access, and a terminal connection to an existing development PC.
