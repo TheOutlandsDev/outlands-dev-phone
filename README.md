@@ -4,6 +4,8 @@
 
 <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/home.png" width="190" alt="Outlands Home with the red-wall artwork"></a> <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/tools-drawer.png" width="190" alt="Outlands tools drawer"></a>
 
+[Outlands Home 0.45.0 Checklist Handoff](docs/OUTLANDS-HOME-0.45.0.md) exports a reviewed checklist run to Markdown.
+
 [Outlands Home 0.44.0 Checklist History](docs/OUTLANDS-HOME-0.44.0.md) adds saved checklist runs with UTC timestamps and optional Casefile links.
 
 [Outlands Home 0.43.0 Ops Kit](docs/OUTLANDS-HOME-0.43.0.md) adds offline checklists for shift start, incident triage, and evidence handoff.

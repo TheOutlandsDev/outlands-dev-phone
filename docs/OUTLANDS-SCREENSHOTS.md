@@ -2,6 +2,16 @@
 
 The V4.2 Motorola captures show Home 0.42.0 and the native Android interface. Newer Home features are shown in disposable Cuttlefish guests.
 
+## Checklist Handoff in Cuttlefish
+
+[Home 0.45.0 release notes](OUTLANDS-HOME-0.45.0.md)
+
+| Save the redacted Markdown | Exported file in Downloads |
+| --- | --- |
+| <a href="screenshots/home-045-handoff-save.png"><img src="screenshots/home-045-handoff-save.png" width="250" alt="Android's local document picker ready to save Outlands Checklist Handoff Markdown in Downloads"></a> | <a href="screenshots/home-045-handoff-downloads.png"><img src="screenshots/home-045-handoff-downloads.png" width="250" alt="The generated Outlands Checklist Handoff Markdown file in the offline guest's Downloads folder"></a> |
+
+The screenshots use a synthetic run in an offline guest. The default filename is `Outlands-Checklist-Handoff.md`. The app's private preview retains its screen-capture protection.
+
 ## Checklist History in Cuttlefish
 
 [Home 0.44.0 release notes](OUTLANDS-HOME-0.44.0.md)
