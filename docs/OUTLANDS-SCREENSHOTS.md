@@ -2,6 +2,16 @@
 
 The V4.2 Motorola captures show Home 0.42.0 and the native Android interface. Newer Home features are shown in disposable Cuttlefish guests.
 
+## Checklist History Backup in Cuttlefish
+
+[Home 0.46.0 release notes](OUTLANDS-HOME-0.46.0.md)
+
+| Checklist backups entry | Save the encrypted file locally |
+| --- | --- |
+| <a href="screenshots/home-046-checklist-backups.png"><img src="screenshots/home-046-checklist-backups.png" width="250" alt="Outlands Ops Kit overview with the Checklist backups button and the three built-in checklists"></a> | <a href="screenshots/home-046-checklist-backup-save.png"><img src="screenshots/home-046-checklist-backup-save.png" width="250" alt="Android local document picker ready to save an encrypted checklist history backup in Downloads"></a> |
+
+Both screenshots use a synthetic completed run in a disposable offline guest. The passphrase screen retains Android screen-capture protection.
+
 ## Checklist Handoff in Cuttlefish
 
 [Home 0.45.0 release notes](OUTLANDS-HOME-0.45.0.md)
