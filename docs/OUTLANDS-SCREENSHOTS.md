@@ -2,6 +2,16 @@
 
 The V4.2 Motorola captures show Home 0.42.0 and the native Android interface. Newer Home features are shown in disposable Cuttlefish guests.
 
+## Linked Restore Review in Cuttlefish
+
+[Home 0.47.0 release notes](OUTLANDS-HOME-0.47.0.md)
+
+| Choose checklist history first | Choose Casefiles from the missing run |
+| --- | --- |
+| <a href="screenshots/home-047-history-restore.png"><img src="screenshots/home-047-history-restore.png" width="250" alt="Android file picker showing the synthetic Checklist History backup for the first restore"></a> | <a href="screenshots/home-047-casefiles-restore.png"><img src="screenshots/home-047-casefiles-restore.png" width="250" alt="Android file picker showing the separate synthetic Casefiles backup after opening Restore Casefiles from a missing link"></a> |
+
+The captures use synthetic backup files and retain Android's screen-capture protection on the app's private screens.
+
 ## Checklist History Backup in Cuttlefish
 
 [Home 0.46.0 release notes](OUTLANDS-HOME-0.46.0.md)
