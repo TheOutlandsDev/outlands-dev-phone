@@ -2,6 +2,12 @@
 
 Home 0.42.0 runs on the Outlands V4.2 hardware pilot and on a clean Cuttlefish guest. These screenshots show the launcher and the native Android interface.
 
+## Motorola boot to Home
+
+[Watch the 9-second MP4](media/outlands-v4.2-motorola-demo.mp4). The clip shows the Outlands boot animation, the first lock screen, and Home 0.42.0. The unlock is omitted, and the final Home frame is held for readability.
+
+## Screenshots
+
 | V4.2 boot · Motorola | V4.2 lock screen · Motorola |
 | <a href="screenshots/boot-animation.png"><img src="screenshots/boot-animation.png" alt="Outlands wordmark and red-wall artwork during the Motorola boot animation" width="250"></a> | <a href="screenshots/lock-screen.png"><img src="screenshots/lock-screen.png" alt="First lock screen after boot, showing a stacked clock over the red-wall artwork" width="250"></a> |
 
