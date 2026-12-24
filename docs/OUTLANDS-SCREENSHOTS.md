@@ -2,6 +2,16 @@
 
 Home 0.42.0 runs on the Outlands V4.2 hardware pilot and on a clean Cuttlefish guest. These screenshots show the launcher and the native Android interface.
 
+## Ops Kit in Cuttlefish
+
+[Home 0.43.0 release notes](OUTLANDS-HOME-0.43.0.md)
+
+| Checklist overview | Field handoff with one step checked |
+| --- | --- |
+| <a href="screenshots/ops-kit-overview.png"><img src="screenshots/ops-kit-overview.png" width="250" alt="Ops Kit lists three offline checklists with their completion counts"></a> | <a href="screenshots/ops-kit-handoff.png"><img src="screenshots/ops-kit-handoff.png" width="250" alt="Field handoff checklist with the redacted copy reviewed and links to verification tools"></a> |
+
+Both screenshots use a disposable offline guest and built-in checklist labels.
+
 ## Motorola demos
 
 [Watch the **Outlands V4.2 Motorola showcase** on YouTube](https://www.youtube.com/shorts/zx8A0wumRFA) (28 seconds). The captioned Short goes from boot and Home through native Settings, the Tools drawer, and an offline synthetic briefing.

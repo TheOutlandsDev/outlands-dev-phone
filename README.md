@@ -4,6 +4,8 @@
 
 <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/home.png" width="190" alt="Outlands Home with the red-wall artwork"></a> <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/tools-drawer.png" width="190" alt="Outlands tools drawer"></a>
 
+[Outlands Home 0.43.0 Ops Kit](docs/OUTLANDS-HOME-0.43.0.md) adds offline checklists for shift start, incident triage, and evidence handoff.
+
 [Outlands Home 0.42.0 release notes](docs/OUTLANDS-HOME-0.42.0.md) cover the stable app upgrade, built-in launcher pilot, and Home 0.40 fallback.
 
 [Outlands V4.2 hiphi qualification](docs/OUTLANDS-V4.2-HIPHI.md) records the original Motorola OTA build, return package, and hardware results with Home 0.40.
