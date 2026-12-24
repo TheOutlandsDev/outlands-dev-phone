@@ -2,9 +2,11 @@
 
 Home 0.42.0 runs on the Outlands V4.2 hardware pilot and on a clean Cuttlefish guest. These screenshots show the launcher and the native Android interface.
 
-## Motorola boot to Home
+## Motorola demos
 
 [Watch the 9-second MP4](media/outlands-v4.2-motorola-demo.mp4). The clip shows the Outlands boot animation, the first lock screen, and Home 0.42.0. The unlock is omitted, and the final Home frame is held for readability.
+
+[Watch the **Quick Settings, Tools, and offline briefing** demo](media/outlands-v4.2-motorola-offline-tools-demo.mp4) (14 seconds). It shows Quick Settings, native Display settings, the Tools drawer, and a synthetic Coding Jobs Briefing rendered in the Motorola's local browser. Wi-Fi and mobile data were off, and Android reported no default network during recording. The native briefing screen's capture protection stayed enabled.
 
 ## Screenshots
 
