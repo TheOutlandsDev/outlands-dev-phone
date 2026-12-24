@@ -19,3 +19,5 @@ The pilot used a no-wipe update. The signed return OTA passed PC verification an
 ## Choose a launcher
 
 Open **Settings → Apps → Default apps → Home app**. Choose **Outlands Home Preview** for 0.42.0 or **Outlands Home** for 0.40. The two apps have separate local data. Use their encrypted backup and restore screens when moving records between them.
+
+[Screenshot gallery](OUTLANDS-SCREENSHOTS.md)
