@@ -1,8 +1,8 @@
 # OUTLANDS Dev Phone
 
-[Outlands Home 0.42.0 release notes](docs/OUTLANDS-HOME-0.42.0.md) cover the stable app upgrade, backup restore, and Home 0.40 fallback.
+[Outlands Home 0.42.0 release notes](docs/OUTLANDS-HOME-0.42.0.md) cover the stable app upgrade, built-in launcher pilot, and Home 0.40 fallback.
 
-[Outlands V4.2 hiphi qualification](docs/OUTLANDS-V4.2-HIPHI.md) records the Motorola OTA build, return package and remaining hardware pilot.
+[Outlands V4.2 hiphi qualification](docs/OUTLANDS-V4.2-HIPHI.md) records the original Motorola OTA build, return package, and hardware results with Home 0.40.
 
 [Alpha 7.50 · Startup under load](docs/ALPHA-7.50-STARTUP.md) records the Settings timeouts and AppSearch comparison. Release on hold.
 
