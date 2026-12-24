@@ -1,6 +1,16 @@
 # Outlands OS screenshot gallery
 
-Home 0.42.0 runs on the Outlands V4.2 hardware pilot and on a clean Cuttlefish guest. These screenshots show the launcher and the native Android interface.
+The V4.2 Motorola captures show Home 0.42.0 and the native Android interface. Newer Home features are shown in disposable Cuttlefish guests.
+
+## Checklist History in Cuttlefish
+
+[Home 0.44.0 release notes](OUTLANDS-HOME-0.44.0.md)
+
+| Completed checklist ready to save | Next run after an offline reboot |
+| --- | --- |
+| <a href="screenshots/home-044-checklist-ready.png"><img src="screenshots/home-044-checklist-ready.png" width="250" alt="Outlands Home 0.44 shows all three shift checklist steps complete and Save completed run available"></a> | <a href="screenshots/home-044-checklist-resumed.png"><img src="screenshots/home-044-checklist-resumed.png" width="250" alt="Outlands Home 0.44 shows one step marked in a new shift checklist after an offline reboot"></a> |
+
+Both screenshots show built-in text and synthetic progress in an offline guest.
 
 ## Ops Kit in Cuttlefish
 
