@@ -4,6 +4,8 @@
 
 <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/home.png" width="190" alt="Outlands Home with the red-wall artwork"></a> <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/tools-drawer.png" width="190" alt="Outlands tools drawer"></a>
 
+[Outlands V4.3.2 Field Mode Recheck](docs/OUTLANDS-V4.3.2-FIELD-MODE-RECHECK.md) keeps a saved check stale after VPN reconnect and lets you recheck the same service.
+
 [Outlands V4.3.1 Field Mode Connection Status](docs/OUTLANDS-V4.3.1-FIELD-MODE-CONNECTION.md) shows the VPN state and last successful service check in UTC.
 
 [Outlands V4.3 Field Mode](docs/OUTLANDS-V4.3-FIELD-MODE.md) opens from Quick Settings and resumes the last Casefile offline.
