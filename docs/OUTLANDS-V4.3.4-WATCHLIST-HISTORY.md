@@ -7,4 +7,6 @@ Open **Field Mode** and tap **History** beside a pinned service. The dialog show
 - After an offline reboot on a Motorola Edge+ (2022), two configured services retained their separate successful UTC timestamps. A third retained its failed attempt and an empty last-success field.
 - In a separate Cuttlefish guest, one synthetic service recorded a success, failure, and recovery. The other recorded a success followed by a failure. Both histories and last-success timestamps matched after an offline reboot.
 
+Use [Watchlist Incident Note](OUTLANDS-V4.3.5-WATCHLIST-INCIDENT-NOTE.md) to file a failed check and its recovery.
+
 The [V4.3.3 Service Watchlist notes](OUTLANDS-V4.3.3-FIELD-MODE-WATCHLIST.md) describe pinning and manual rechecks.
