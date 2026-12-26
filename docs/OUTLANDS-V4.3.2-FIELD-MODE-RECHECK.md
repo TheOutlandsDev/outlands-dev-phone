@@ -1,5 +1,7 @@
 # Outlands V4.3.2 · Field Mode Recheck
 
+[V4.3.3 tracks results separately for each pinned service](OUTLANDS-V4.3.3-FIELD-MODE-WATCHLIST.md).
+
 Open **Field Mode** from Quick Settings. After Android reports a VPN reconnect, the last successful service check keeps its UTC timestamp and shows **Stale · Recheck required**.
 
 Tap **Recheck service** to check the same service. If the request fails, Field Mode keeps the last successful timestamp. A successful response updates the saved timestamp and shows **Recent · Saved result**.
