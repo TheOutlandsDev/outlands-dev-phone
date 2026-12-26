@@ -4,6 +4,8 @@
 
 <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/home.png" width="190" alt="Outlands Home with the red-wall artwork"></a> <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/tools-drawer.png" width="190" alt="Outlands tools drawer"></a>
 
+[Outlands V4.3.10 Paired Restore Readiness](docs/OUTLANDS-V4.3.10-PAIRED-RESTORE-READINESS.md) compares a Casefiles backup with a Home settings backup before importing either.
+
 [Outlands V4.3.9 Incident Restore Readiness](docs/OUTLANDS-V4.3.9-INCIDENT-RESTORE-READINESS.md) shows which open incidents have their original service configuration before a Casefiles merge.
 
 [Outlands V4.3.8 Incident Backup & Restore](docs/OUTLANDS-V4.3.8-INCIDENT-BACKUP-RESTORE.md) restores open incidents from encrypted Casefiles and preserves newer resolutions when an older backup is reimported.

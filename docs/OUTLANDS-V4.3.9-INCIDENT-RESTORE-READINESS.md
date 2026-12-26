@@ -10,3 +10,5 @@ The preview shows the Casefile, UTC failure time, and service configuration stat
 - On a Motorola Edge+ (2022), an offline preview recognized the exact match and flagged the changed address. Its rows omitted service names and URLs. Canceling the preview left the saved Casefiles unchanged.
 
 [Incident Backup & Restore](OUTLANDS-V4.3.8-INCIDENT-BACKUP-RESTORE.md)
+
+V4.3.10 also checks whether a selected Home settings backup supplies the original services. [Paired Restore Readiness](OUTLANDS-V4.3.10-PAIRED-RESTORE-READINESS.md)
