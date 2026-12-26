@@ -1,5 +1,7 @@
 # Outlands V4.3 · Field Mode
 
+[V4.3.1 adds VPN state and a saved UTC service check](OUTLANDS-V4.3.1-FIELD-MODE-CONNECTION.md).
+
 Open **Field Mode** from Android Quick Settings to check connectivity, resume a Casefile, or open Grafana, checklists, and service checks. The last Casefile can reopen while the phone is offline. The built-in synthetic Outlands alert shows a generic message on the lock screen and opens its details after unlock.
 
 ## What passed
