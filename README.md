@@ -4,6 +4,8 @@
 
 <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/home.png" width="190" alt="Outlands Home with the red-wall artwork"></a> <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/tools-drawer.png" width="190" alt="Outlands tools drawer"></a>
 
+[Outlands V4.3 Field Mode](docs/OUTLANDS-V4.3-FIELD-MODE.md) opens from Quick Settings and resumes the last Casefile offline.
+
 [Outlands Home 0.47.0 Linked Restore Review](docs/OUTLANDS-HOME-0.47.0.md) shows Casefile link availability and helps reopen missing links after a Casefiles restore.
 
 [Outlands Home 0.46.0 Checklist History Backup](docs/OUTLANDS-HOME-0.46.0.md) adds encrypted backup and duplicate-safe restore for saved runs.

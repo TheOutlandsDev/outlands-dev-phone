@@ -2,6 +2,16 @@
 
 The V4.2 Motorola captures show Home 0.42.0 and the native Android interface. Newer Home features are shown in disposable Cuttlefish guests.
 
+## Field Mode in Cuttlefish
+
+[Outlands V4.3 Field Mode notes](OUTLANDS-V4.3-FIELD-MODE.md)
+
+| Field Mode in Quick Settings | Generic alert on the lock screen |
+| --- | --- |
+| <a href="screenshots/v43-field-mode-tile.png"><img src="screenshots/v43-field-mode-tile.png" width="250" alt="Android Quick Settings with the Outlands Field Mode tile on"></a> | <a href="screenshots/v43-field-mode-locked-alert.png"><img src="screenshots/v43-field-mode-locked-alert.png" width="250" alt="The locked Android guest shows a generic Outlands alert without incident details"></a> |
+
+The highlighted shield is the active Field Mode tile. Both captures use a disposable offline Cuttlefish guest, and the alert uses synthetic data.
+
 ## Linked Restore Review in Cuttlefish
 
 [Home 0.47.0 release notes](OUTLANDS-HOME-0.47.0.md)
