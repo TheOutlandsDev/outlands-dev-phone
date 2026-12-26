@@ -4,6 +4,8 @@
 
 <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/home.png" width="190" alt="Outlands Home with the red-wall artwork"></a> <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/tools-drawer.png" width="190" alt="Outlands tools drawer"></a>
 
+[Outlands V4.3.7 Open Watchlist Incidents](docs/OUTLANDS-V4.3.7-OPEN-WATCHLIST-INCIDENTS.md) keeps an incident available for follow-up after its failed check leaves recent history.
+
 [Outlands V4.3.6 Watchlist Incident Follow-up](docs/OUTLANDS-V4.3.6-WATCHLIST-INCIDENT-FOLLOWUP.md) lets you file a failure first and attach a recovery to the same Casefile note later.
 
 [Outlands V4.3.5 Watchlist Incident Note](docs/OUTLANDS-V4.3.5-WATCHLIST-INCIDENT-NOTE.md) files a failed check and its recovery in a Casefile for offline review.

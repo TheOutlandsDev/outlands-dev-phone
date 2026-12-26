@@ -10,3 +10,5 @@ After a successful recheck, select the original failure in the service's recent 
 - A Cuttlefish pilot used synthetic records to verify offline persistence, exclude an earlier success and an unrelated Casefile, and check that filing the same failure again created no duplicate.
 
 [Previous Watchlist Incident Note release](OUTLANDS-V4.3.5-WATCHLIST-INCIDENT-NOTE.md)
+
+V4.3.7 lets you resume open incidents whose original failed check has aged out of recent history. [Open Watchlist Incidents](OUTLANDS-V4.3.7-OPEN-WATCHLIST-INCIDENTS.md)
