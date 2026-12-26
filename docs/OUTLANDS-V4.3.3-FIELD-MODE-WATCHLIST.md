@@ -1,5 +1,7 @@
 # Outlands V4.3.3 · Field Mode Service Watchlist
 
+[V4.3.4 adds offline history for each pinned service](OUTLANDS-V4.3.4-WATCHLIST-HISTORY.md).
+
 Open **Field Mode → Pin services** to add configured services to your watchlist. Each pin shows the latest check outcome and, when a check has succeeded, its last successful UTC timestamp.
 
 After the VPN reconnects, saved results stay stale until you check each service. A successful manual check updates that service’s timestamp. A failed check leaves its earlier successful timestamp in place.

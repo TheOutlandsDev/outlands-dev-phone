@@ -4,6 +4,8 @@
 
 <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/home.png" width="190" alt="Outlands Home with the red-wall artwork"></a> <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/tools-drawer.png" width="190" alt="Outlands tools drawer"></a>
 
+[Outlands V4.3.4 Watchlist History](docs/OUTLANDS-V4.3.4-WATCHLIST-HISTORY.md) keeps a UTC history and last successful check for each pinned service.
+
 [Outlands V4.3.3 Field Mode Service Watchlist](docs/OUTLANDS-V4.3.3-FIELD-MODE-WATCHLIST.md) pins several services with independent check outcomes and UTC timestamps.
 
 [Outlands V4.3.2 Field Mode Recheck](docs/OUTLANDS-V4.3.2-FIELD-MODE-RECHECK.md) keeps a saved check stale after VPN reconnect and lets you recheck the same service.
