@@ -10,3 +10,5 @@ The note keeps the two UTC timestamps and normalized results. It excludes the se
 - On a Motorola Edge+ (2022), a manual recheck succeeded after the VPN reconnected. The failure and recovery reopened offline in the selected Casefile and matched the preview.
 
 [Watchlist History](OUTLANDS-V4.3.4-WATCHLIST-HISTORY.md) explains how to review earlier attempts.
+
+V4.3.6 adds the option to file a failure first and attach its recovery later. [Watchlist Incident Follow-up](OUTLANDS-V4.3.6-WATCHLIST-INCIDENT-FOLLOWUP.md)
