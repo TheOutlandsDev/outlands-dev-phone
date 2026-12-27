@@ -10,3 +10,5 @@ The preview shows whether the settings backup contains the original configuratio
 - On a Motorola Edge+ (2022), the two offline previews agreed with Cuttlefish. The saved Casefiles and Home settings were byte-identical before and after both previews.
 
 [Incident Restore Readiness](OUTLANDS-V4.3.9-INCIDENT-RESTORE-READINESS.md)
+
+[V4.3.11 Restore Impact Preview](OUTLANDS-V4.3.11-RESTORE-IMPACT-PREVIEW.md) adds a comparison against the services configured on the device.
