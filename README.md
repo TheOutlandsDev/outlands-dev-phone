@@ -4,6 +4,8 @@
 
 <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/home.png" width="190" alt="Outlands Home with the red-wall artwork"></a> <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/tools-drawer.png" width="190" alt="Outlands tools drawer"></a>
 
+[Outlands V4.3.15 Verified Rollback](docs/OUTLANDS-V4.3.15-VERIFIED-ROLLBACK.md) checks an encrypted Home settings backup against your current setup without applying a restore.
+
 [Outlands V4.3.14 Restore Safeguards](docs/OUTLANDS-V4.3.14-RESTORE-SAFEGUARDS.md) saves service pins in encrypted backups and warns which favorites and pins a restore would remove.
 
 [Outlands V4.3.13 Restore Rehearsal](docs/OUTLANDS-V4.3.13-RESTORE-REHEARSAL.md) checks the predicted incident links and the return to your original settings in memory before you apply a backup.

@@ -26,3 +26,5 @@ A retained service ID can point to a different address. Review incident matches 
 On a Motorola, both backup formats showed the expected warnings. The tester dismissed both dialogs and verified that the saved data stayed unchanged. In a clean Cuttlefish guest, both restore and rollback cycles returned the original pin order, watchlist, favorites, workspace and incident matches. The original settings and Casefiles checksums matched after each rollback.
 
 [How Restore Rehearsal checks incident links](OUTLANDS-V4.3.13-RESTORE-REHEARSAL.md)
+
+[Check your backup with Verified Rollback](OUTLANDS-V4.3.15-VERIFIED-ROLLBACK.md)
