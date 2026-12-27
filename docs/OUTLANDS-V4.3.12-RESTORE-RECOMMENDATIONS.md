@@ -27,3 +27,5 @@ Cuttlefish and a Motorola Edge+ (2022) recommended the same file after the selec
 This documentation includes a synthetic example. To try it, use your own encrypted backups.
 
 [Compare a single settings backup with the current configuration](OUTLANDS-V4.3.11-RESTORE-IMPACT-PREVIEW.md)
+
+[Rehearse the recommended backup in memory](OUTLANDS-V4.3.13-RESTORE-REHEARSAL.md)
