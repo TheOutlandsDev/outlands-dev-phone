@@ -31,3 +31,5 @@ On a Motorola, reversing the two candidates selected the same backup both times.
 In a clean Cuttlefish guest, the test applied the recommended backup to disposable data and verified the resulting links. Restoring the original settings brought the settings and Casefiles checksums back to their starting values.
 
 [How Home ranks the two backups](OUTLANDS-V4.3.12-RESTORE-RECOMMENDATIONS.md)
+
+[Review pin changes with Restore Safeguards](OUTLANDS-V4.3.14-RESTORE-SAFEGUARDS.md)
