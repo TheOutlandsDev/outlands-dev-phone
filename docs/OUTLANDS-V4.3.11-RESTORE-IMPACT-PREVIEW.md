@@ -24,3 +24,5 @@ Cuttlefish and a Motorola Edge+ (2022) each showed one gained match and one lost
 This page documents the feature. To try it, you need a compatible Home build and your own encrypted backups.
 
 [Previous release · Paired Restore Readiness](OUTLANDS-V4.3.10-PAIRED-RESTORE-READINESS.md)
+
+To compare two settings backups, see [V4.3.12 Restore Recommendations](OUTLANDS-V4.3.12-RESTORE-RECOMMENDATIONS.md).

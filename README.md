@@ -4,6 +4,8 @@
 
 <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/home.png" width="190" alt="Outlands Home with the red-wall artwork"></a> <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/tools-drawer.png" width="190" alt="Outlands tools drawer"></a>
 
+[Outlands V4.3.12 Restore Recommendations](docs/OUTLANDS-V4.3.12-RESTORE-RECOMMENDATIONS.md) compares two Home settings backups and shows which one would keep more existing incident links.
+
 [Outlands V4.3.11 Restore Impact Preview](docs/OUTLANDS-V4.3.11-RESTORE-IMPACT-PREVIEW.md) shows which open incidents would gain or lose a service match if you restored Home settings.
 
 [Outlands V4.3.10 Paired Restore Readiness](docs/OUTLANDS-V4.3.10-PAIRED-RESTORE-READINESS.md) compares a Casefiles backup with a Home settings backup before importing either.
