@@ -2,6 +2,16 @@
 
 The V4.2 Motorola captures show Home 0.42.0 and the native Android interface. Newer Home features are shown in disposable Cuttlefish guests.
 
+## Daily Trial Log in Cuttlefish
+
+[Save and resolve a check-in in V4.5.1](OUTLANDS-V4.5.1-DAILY-TRIAL-LOG.md)
+
+These offline guest screens show synthetic entries reopened after reboot and the history after resolving the hotspot blocker.
+
+| Blockers first | Reopened check-in | Resolved in history |
+| --- | --- | --- |
+| <a href="screenshots/v451-blockers.png"><img src="screenshots/v451-blockers.png" width="240" alt="Unresolved camera and hotspot blockers above the battery check-in"></a> | <a href="screenshots/v451-detail.png"><img src="screenshots/v451-detail.png" width="240" alt="Camera check-in detail with its note and Needed iPhone flag"></a> | <a href="screenshots/v451-resolved.png"><img src="screenshots/v451-resolved.png" width="240" alt="Resolved hotspot check-in in history with camera still listed as an unresolved blocker"></a> |
+
 ## Daily Setup in Cuttlefish
 
 [Use Daily Setup in V4.5](OUTLANDS-V4.5-DAILY-SETUP.md)
