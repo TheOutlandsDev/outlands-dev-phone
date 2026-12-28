@@ -2,6 +2,22 @@
 
 The V4.2 Motorola captures show Home 0.42.0 and the native Android interface. Newer Home features are shown in disposable Cuttlefish guests.
 
+## Live Workspace Cards in Cuttlefish
+
+[Set up Live Workspace Cards in V4.4.4](OUTLANDS-V4.4.4-LIVE-WORKSPACE-CARDS.md)
+
+These offline guest screenshots use synthetic data. Select a picture for the full-size view.
+
+| Ops · Expanded | Lab · Compact | Field · Expanded |
+| --- | --- | --- |
+| <a href="screenshots/v444-ops.png"><img src="screenshots/v444-ops.png" width="240" alt="Ops showing no saved service checks, offline connectivity and zero open incidents"></a> | <a href="screenshots/v444-lab.png"><img src="screenshots/v444-lab.png" width="240" alt="Compact Lab cards showing Scope, Research and Fixtures"></a> | <a href="screenshots/v444-field.png"><img src="screenshots/v444-field.png" width="240" alt="Expanded Field cards with empty evidence and Notebook counts"></a> |
+
+| Personal · Compact | Card editor | Lab after advancing |
+| --- | --- | --- |
+| <a href="screenshots/v444-personal.png"><img src="screenshots/v444-personal.png" width="240" alt="Personal showing battery level, free storage, Frequent app and the date"></a> | <a href="screenshots/v444-editor.png"><img src="screenshots/v444-editor.png" width="240" alt="Personal card editor with Compact selected, visibility checkboxes and reorder arrows"></a> | <a href="screenshots/v444-fixtures.png"><img src="screenshots/v444-fixtures.png" width="240" alt="Log Lab showing Fixtures after the exercise advanced"></a> |
+
+Compare the two Lab views. After the exercise advances from **Scope** to **Fixtures**, the resume panel and Log Lab card both show the new step. The Personal editor shows **Frequent app** before it was enabled.
+
 ## Smart Workspaces in Cuttlefish
 
 [Outlands Home V4.4.3 guide](OUTLANDS-V4.4.3-SMART-WORKSPACES.md)
