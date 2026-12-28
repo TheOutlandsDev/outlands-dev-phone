@@ -2,6 +2,16 @@
 
 The V4.2 Motorola captures show Home 0.42.0 and the native Android interface. Newer Home features are shown in disposable Cuttlefish guests.
 
+## Smart Workspaces in Cuttlefish
+
+[Outlands Home V4.4.3 guide](OUTLANDS-V4.4.3-SMART-WORKSPACES.md)
+
+| Personal after reboot | Wallpaper and accent | Personal folder |
+| --- | --- | --- |
+| <a href="screenshots/v443-personal.png"><img src="screenshots/v443-personal.png" width="240" alt="Personal selected in the four-workspace dock with Clock in the first favorite slot"></a> | <a href="screenshots/v443-customize.png"><img src="screenshots/v443-customize.png" width="240" alt="Personalization editor with the Night wallpaper and Mint accent selected"></a> | <a href="screenshots/v443-daily.png"><img src="screenshots/v443-daily.png" width="240" alt="Daily folder in Personal showing the Daylight demo shortcut with a mint globe icon"></a> |
+
+In this offline guest, the same demo app appears as **Daylight** in Personal and **Ops Radar** in Ops. The images show launcher settings and synthetic apps.
+
 ## Personalization Backup in Cuttlefish
 
 [Outlands Home V4.4.2 guide](OUTLANDS-V4.4.2-PERSONALIZATION-BACKUP.md)

@@ -4,6 +4,8 @@
 
 <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/home.png" width="190" alt="Outlands Home with the red-wall artwork"></a> <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/tools-drawer.png" width="190" alt="Outlands tools drawer"></a>
 
+[Outlands Home V4.4.3 · Smart Workspaces](docs/OUTLANDS-V4.4.3-SMART-WORKSPACES.md) adds Personal, separate favorites and themes, and a Pending Apps review. [See the screenshots](docs/OUTLANDS-SCREENSHOTS.md#smart-workspaces-in-cuttlefish).
+
 [Outlands Home V4.4.2 · Personalization Backup](docs/OUTLANDS-V4.4.2-PERSONALIZATION-BACKUP.md) saves names, icons, folders and workspace visibility in encrypted Home backups. [See the screenshots](docs/OUTLANDS-SCREENSHOTS.md#personalization-backup-in-cuttlefish).
 
 [Outlands Home V4.4.1 · Personalization](docs/OUTLANDS-V4.4.1-PERSONALIZATION.md) lets you rename apps, choose Outlands icons and group apps into folders. [See the screenshots](docs/OUTLANDS-SCREENSHOTS.md#personalization-in-cuttlefish).
