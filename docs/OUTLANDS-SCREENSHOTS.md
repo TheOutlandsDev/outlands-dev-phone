@@ -2,6 +2,16 @@
 
 The V4.2 Motorola captures show Home 0.42.0 and the native Android interface. Newer Home features are shown in disposable Cuttlefish guests.
 
+## App Center in Cuttlefish
+
+[Outlands Home V4.4.0 guide](OUTLANDS-V4.4.0-APP-CENTER.md)
+
+| Field workspace | App controls | Install & update |
+| --- | --- | --- |
+| <a href="screenshots/v440-app-center.png"><img src="screenshots/v440-app-center.png" width="240" alt="App Center lists Beacon Demo and Pocket Demo in the Field workspace"></a> | <a href="screenshots/v440-app-controls.png"><img src="screenshots/v440-app-controls.png" width="240" alt="Beacon Demo is visible in Ops and Field and hidden in Lab, with a camera permission grant shown below"></a> | <a href="screenshots/v440-install.png"><img src="screenshots/v440-install.png" width="240" alt="Install and update offers Open Files and Open Downloads while both stores are unavailable in the guest"></a> |
+
+These screenshots use synthetic apps in an offline guest. Beacon Demo appears in Field even though Lab is unchecked. The Motorola pilot is documented separately in the guide.
+
 ## Field Mode in Cuttlefish
 
 [Outlands V4.3 Field Mode notes](OUTLANDS-V4.3-FIELD-MODE.md)
