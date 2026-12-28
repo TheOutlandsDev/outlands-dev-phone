@@ -2,6 +2,16 @@
 
 The V4.2 Motorola captures show Home 0.42.0 and the native Android interface. Newer Home features are shown in disposable Cuttlefish guests.
 
+## Trial Log Backup in Cuttlefish
+
+[Back up and restore the Trial Log in V4.5.2](OUTLANDS-V4.5.2-TRIAL-LOG-BACKUP.md)
+
+The offline guest screenshots show synthetic check-ins after their first restore, after reimporting an older backup, and after reboot.
+
+| First restore | After the older backup | Resolved after reboot |
+| --- | --- | --- |
+| <a href="screenshots/v452-restored.png"><img src="screenshots/v452-restored.png" width="240" alt="Restored Trial Log with an open camera blocker, resolved hotspot blocker, and battery check-in"></a> | <a href="screenshots/v452-older.png"><img src="screenshots/v452-older.png" width="240" alt="Camera and hotspot both remain resolved after importing the older backup"></a> | <a href="screenshots/v452-reboot.png"><img src="screenshots/v452-reboot.png" width="240" alt="Reopened camera check-in with its resolution and note after reboot"></a> |
+
 ## Daily Trial Log in Cuttlefish
 
 [Save and resolve a check-in in V4.5.1](OUTLANDS-V4.5.1-DAILY-TRIAL-LOG.md)

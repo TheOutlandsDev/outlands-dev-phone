@@ -4,6 +4,8 @@
 
 <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/home.png" width="190" alt="Outlands Home with the red-wall artwork"></a> <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/tools-drawer.png" width="190" alt="Outlands tools drawer"></a>
 
+[Outlands Home V4.5.2 · Trial Log Backup & Restore](docs/OUTLANDS-V4.5.2-TRIAL-LOG-BACKUP.md) adds encrypted backups and a restore preview that preserves resolved blockers. [See the offline restore](docs/OUTLANDS-SCREENSHOTS.md#trial-log-backup-in-cuttlefish).
+
 [Outlands Home V4.5.1 · Daily Trial Log](docs/OUTLANDS-V4.5.1-DAILY-TRIAL-LOG.md) records check-ins and shows unresolved blockers first. [See the offline examples](docs/OUTLANDS-SCREENSHOTS.md#daily-trial-log-in-cuttlefish).
 
 [Outlands Home V4.5 · Daily Setup](docs/OUTLANDS-V4.5-DAILY-SETUP.md) adds a migration checklist and four daily shortcuts in Personal. [See examples from the offline guest](docs/OUTLANDS-SCREENSHOTS.md#daily-setup-in-cuttlefish).
