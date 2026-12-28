@@ -2,6 +2,14 @@
 
 The V4.2 Motorola captures show Home 0.42.0 and the native Android interface. Newer Home features are shown in disposable Cuttlefish guests.
 
+## Workspace Suggestions in Cuttlefish
+
+[Set up Workspace Suggestions in V4.4.6](OUTLANDS-V4.4.6-WORKSPACE-SUGGESTIONS.md)
+
+An offline guest with a synthetic VPN shows **Switch to Ops** and **Dismiss** in Field after the preference is enabled.
+
+<a href="screenshots/v446-vpn-suggestion.png"><img src="screenshots/v446-vpn-suggestion.png" width="240" alt="Outlands Home in Field showing a VPN connected banner with Switch to Ops and Dismiss buttons"></a>
+
 ## Smart Folders in Cuttlefish
 
 [Set up Smart Folders in V4.4.5](OUTLANDS-V4.4.5-SMART-FOLDERS.md)
