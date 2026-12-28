@@ -2,6 +2,16 @@
 
 The V4.2 Motorola captures show Home 0.42.0 and the native Android interface. Newer Home features are shown in disposable Cuttlefish guests.
 
+## Trial Review Export in Cuttlefish
+
+[Preview and save the seven-day Markdown summary in V4.5.4](OUTLANDS-V4.5.4-TRIAL-REVIEW-EXPORT.md)
+
+The offline guest shows a counts-only Markdown preview and the save confirmation. The fixture included private-looking titles and notes that did not appear in the report.
+
+| Markdown preview | Saved confirmation |
+| --- | --- |
+| <a href="screenshots/v454-preview.png"><img src="screenshots/v454-preview.png" width="240" alt="Trial Review Markdown preview with example dates, totals and check-in counts"></a> | <a href="screenshots/v454-saved.png"><img src="screenshots/v454-saved.png" width="240" alt="Trial Review Markdown save confirmation with the same synthetic summary"></a> |
+
 ## Trial Review in Cuttlefish
 
 [Read a seven-day Trial Review in V4.5.3](OUTLANDS-V4.5.3-TRIAL-REVIEW.md)
