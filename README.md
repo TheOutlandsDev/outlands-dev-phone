@@ -4,6 +4,8 @@
 
 <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/home.png" width="190" alt="Outlands Home with the red-wall artwork"></a> <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/tools-drawer.png" width="190" alt="Outlands tools drawer"></a>
 
+[Outlands Home V4.4.5 · Smart Folders](docs/OUTLANDS-V4.4.5-SMART-FOLDERS.md) groups apps by category and lets you override the folder in each workspace. [See the Ops and Lab examples](docs/OUTLANDS-SCREENSHOTS.md#smart-folders-in-cuttlefish).
+
 [Outlands Home V4.4.4 · Live Workspace Cards](docs/OUTLANDS-V4.4.4-LIVE-WORKSPACE-CARDS.md) lets you choose, arrange and refresh cards in each workspace. [See all four layouts](docs/OUTLANDS-SCREENSHOTS.md#live-workspace-cards-in-cuttlefish).
 
 [Outlands Home V4.4.3 · Smart Workspaces](docs/OUTLANDS-V4.4.3-SMART-WORKSPACES.md) adds Personal, separate favorites and themes, and a Pending Apps review. [See the screenshots](docs/OUTLANDS-SCREENSHOTS.md#smart-workspaces-in-cuttlefish).

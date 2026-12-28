@@ -2,6 +2,16 @@
 
 The V4.2 Motorola captures show Home 0.42.0 and the native Android interface. Newer Home features are shown in disposable Cuttlefish guests.
 
+## Smart Folders in Cuttlefish
+
+[Set up Smart Folders in V4.4.5](OUTLANDS-V4.4.5-SMART-FOLDERS.md)
+
+The same synthetic app appears in the manually chosen **Ops Kit** folder in Ops and in its Android category in Lab. Both images were taken after an offline reboot.
+
+| Ops · Manual override | Lab · Automatic category |
+| --- | --- |
+| <a href="screenshots/v445-ops-override.png"><img src="screenshots/v445-ops-override.png" width="240" alt="The Beacon Demo app in the Ops Kit folder in Ops"></a> | <a href="screenshots/v445-lab-category.png"><img src="screenshots/v445-lab-category.png" width="240" alt="The Beacon Demo app in the Maps and Navigation category in Lab"></a> |
+
 ## Live Workspace Cards in Cuttlefish
 
 [Set up Live Workspace Cards in V4.4.4](OUTLANDS-V4.4.4-LIVE-WORKSPACE-CARDS.md)
