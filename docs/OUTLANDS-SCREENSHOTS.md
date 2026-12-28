@@ -2,6 +2,16 @@
 
 The V4.2 Motorola captures show Home 0.42.0 and the native Android interface. Newer Home features are shown in disposable Cuttlefish guests.
 
+## Personalization in Cuttlefish
+
+[Outlands Home V4.4.1 guide](OUTLANDS-V4.4.1-PERSONALIZATION.md)
+
+| Choose an icon | Open the folder | Pin to Home |
+| --- | --- | --- |
+| <a href="screenshots/v441-editor.png"><img src="screenshots/v441-editor.png" width="240" alt="Beacon Demo renamed Ops Radar with the gold Signal icon selected"></a> | <a href="screenshots/v441-folder.png"><img src="screenshots/v441-folder.png" width="240" alt="Outlands Kit with Ops Radar and Ops Vault after the demo update"></a> | <a href="screenshots/v441-pin.png"><img src="screenshots/v441-pin.png" width="240" alt="Ops Radar in the first shortcut slot below the red wall artwork"></a> |
+
+These screenshots show synthetic apps in an offline Android guest. The same Signal icon follows Ops Radar from the editor into the folder and onto Home.
+
 ## App Center in Cuttlefish
 
 [Outlands Home V4.4.0 guide](OUTLANDS-V4.4.0-APP-CENTER.md)
