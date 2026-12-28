@@ -2,6 +2,16 @@
 
 The V4.2 Motorola captures show Home 0.42.0 and the native Android interface. Newer Home features are shown in disposable Cuttlefish guests.
 
+## Focus Mode in Cuttlefish
+
+[Start and end a session in V4.4.7](OUTLANDS-V4.4.7-FOCUS-MODE.md)
+
+The offline guest shows an active session, a countdown that resumed after reboot, and the full layout after ending the session.
+
+| Active session | Resumed after reboot | Cards restored |
+| --- | --- | --- |
+| <a href="screenshots/v447-active.png"><img src="screenshots/v447-active.png" width="240" alt="Focus Mode countdown with briefing and favorites visible"></a> | <a href="screenshots/v447-after-reboot.png"><img src="screenshots/v447-after-reboot.png" width="240" alt="Focus Mode countdown resumed after the offline reboot"></a> | <a href="screenshots/v447-restored.png"><img src="screenshots/v447-restored.png" width="240" alt="Live Workspace Cards visible again after ending Focus Mode"></a> |
+
 ## Workspace Suggestions in Cuttlefish
 
 [Set up Workspace Suggestions in V4.4.6](OUTLANDS-V4.4.6-WORKSPACE-SUGGESTIONS.md)
