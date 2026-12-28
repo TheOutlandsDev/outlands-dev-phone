@@ -2,6 +2,16 @@
 
 The V4.2 Motorola captures show Home 0.42.0 and the native Android interface. Newer Home features are shown in disposable Cuttlefish guests.
 
+## Personalization Backup in Cuttlefish
+
+[Outlands Home V4.4.2 guide](OUTLANDS-V4.4.2-PERSONALIZATION-BACKUP.md)
+
+| Ops while Pocket is missing | Ops after reinstalling Pocket | Lab with the saved visibility rule |
+| --- | --- | --- |
+| <a href="screenshots/v442-pending.png"><img src="screenshots/v442-pending.png" width="240" alt="Outlands Kit in Ops with only Ops Radar while Pocket is missing"></a> | <a href="screenshots/v442-reinstalled.png"><img src="screenshots/v442-reinstalled.png" width="240" alt="Ops Radar and Ops Vault with its Shield icon together in Outlands Kit"></a> | <a href="screenshots/v442-lab.png"><img src="screenshots/v442-lab.png" width="240" alt="Lab shows only Ops Radar because Ops Vault is hidden in this workspace"></a> |
+
+These offline guest screenshots use demo apps. The same one-app folder has two causes. In the first view Pocket is missing. In the Lab view it is installed and hidden by a workspace rule.
+
 ## Personalization in Cuttlefish
 
 [Outlands Home V4.4.1 guide](OUTLANDS-V4.4.1-PERSONALIZATION.md)

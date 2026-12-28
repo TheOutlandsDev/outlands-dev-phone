@@ -4,6 +4,8 @@
 
 <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/home.png" width="190" alt="Outlands Home with the red-wall artwork"></a> <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/tools-drawer.png" width="190" alt="Outlands tools drawer"></a>
 
+[Outlands Home V4.4.2 · Personalization Backup](docs/OUTLANDS-V4.4.2-PERSONALIZATION-BACKUP.md) saves names, icons, folders and workspace visibility in encrypted Home backups. [See the screenshots](docs/OUTLANDS-SCREENSHOTS.md#personalization-backup-in-cuttlefish).
+
 [Outlands Home V4.4.1 · Personalization](docs/OUTLANDS-V4.4.1-PERSONALIZATION.md) lets you rename apps, choose Outlands icons and group apps into folders. [See the screenshots](docs/OUTLANDS-SCREENSHOTS.md#personalization-in-cuttlefish).
 
 [Outlands Home V4.4.0 · App Center](docs/OUTLANDS-V4.4.0-APP-CENTER.md) lets you choose which apps appear in each workspace and review their permissions. [See the screenshots](docs/OUTLANDS-SCREENSHOTS.md#app-center-in-cuttlefish).
