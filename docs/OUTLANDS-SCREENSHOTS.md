@@ -2,6 +2,16 @@
 
 The V4.2 Motorola captures show Home 0.42.0 and the native Android interface. Newer Home features are shown in disposable Cuttlefish guests.
 
+## Trial Review in Cuttlefish
+
+[Read a seven-day Trial Review in V4.5.3](OUTLANDS-V4.5.3-TRIAL-REVIEW.md)
+
+The offline guest shows synthetic check-ins after reboot. Six days are logged, one is missing, and the midweek hotspot blocker remains in fallback history as resolved.
+
+| Seven-day overview | Days and iPhone fallbacks |
+| --- | --- |
+| <a href="screenshots/v453-summary.png"><img src="screenshots/v453-summary.png" width="240" alt="Trial Review totals with six days logged, one missing day, one open blocker and two iPhone fallbacks"></a> | <a href="screenshots/v453-activity.png"><img src="screenshots/v453-activity.png" width="240" alt="Daily activity rows and fallback history showing the resolved hotspot check-in"></a> |
+
 ## Trial Log Backup in Cuttlefish
 
 [Back up and restore the Trial Log in V4.5.2](OUTLANDS-V4.5.2-TRIAL-LOG-BACKUP.md)
