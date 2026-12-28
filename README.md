@@ -4,6 +4,8 @@
 
 <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/home.png" width="190" alt="Outlands Home with the red-wall artwork"></a> <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/tools-drawer.png" width="190" alt="Outlands tools drawer"></a>
 
+[Outlands Home V4.5 · Daily Setup](docs/OUTLANDS-V4.5-DAILY-SETUP.md) adds a migration checklist and four daily shortcuts in Personal. [See examples from the offline guest](docs/OUTLANDS-SCREENSHOTS.md#daily-setup-in-cuttlefish).
+
 [Outlands Home V4.4.7 · Focus Mode](docs/OUTLANDS-V4.4.7-FOCUS-MODE.md) adds timed sessions that hide Home cards and restore them when the session ends. [See Focus Mode after reboot](docs/OUTLANDS-SCREENSHOTS.md#focus-mode-in-cuttlefish).
 
 [Outlands Home V4.4.6 · Workspace Suggestions](docs/OUTLANDS-V4.4.6-WORKSPACE-SUGGESTIONS.md) adds an opt-in prompt to switch to Ops when Android sees a VPN. [See the prompt in Cuttlefish](docs/OUTLANDS-SCREENSHOTS.md#workspace-suggestions-in-cuttlefish).

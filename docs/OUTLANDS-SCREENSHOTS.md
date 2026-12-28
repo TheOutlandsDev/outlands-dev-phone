@@ -2,6 +2,16 @@
 
 The V4.2 Motorola captures show Home 0.42.0 and the native Android interface. Newer Home features are shown in disposable Cuttlefish guests.
 
+## Daily Setup in Cuttlefish
+
+[Use Daily Setup in V4.5](OUTLANDS-V4.5-DAILY-SETUP.md)
+
+These screens show synthetic checklist states from the offline guest after reboot.
+
+| Personal dock | Checklist progress | Keep the number on iPhone |
+| --- | --- | --- |
+| <a href="screenshots/v450-personal.png"><img src="screenshots/v450-personal.png" width="240" alt="Personal Home with Daily Setup and Phone, Messages, Camera, and Maps shortcuts"></a> | <a href="screenshots/v450-checklist.png"><img src="screenshots/v450-checklist.png" width="240" alt="Daily Setup with example statuses for Contacts and Calendar"></a> | <a href="screenshots/v450-iphone.png"><img src="screenshots/v450-iphone.png" width="240" alt="Daily Setup showing the instruction to keep the number on iPhone and the Still on iPhone status"></a> |
+
 ## Focus Mode in Cuttlefish
 
 [Start and end a session in V4.4.7](OUTLANDS-V4.4.7-FOCUS-MODE.md)
