@@ -4,6 +4,8 @@
 
 <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/home.png" width="190" alt="Outlands Home with the red-wall artwork"></a> <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/tools-drawer.png" width="190" alt="Outlands tools drawer"></a>
 
+[Outlands Home V4.5.7 · Readiness History](docs/OUTLANDS-V4.5.7-READINESS-HISTORY.md) adds per-check history and retest flags after Android build changes. [See the synthetic pilot](docs/OUTLANDS-SCREENSHOTS.md#readiness-history-in-cuttlefish).
+
 [Outlands Home V4.5.6 · Daily Driver Readiness](docs/OUTLANDS-V4.5.6-DAILY-DRIVER-READINESS.md) adds camera, hotspot, and alert checks linked to Trial Retest. [See the synthetic pilot](docs/OUTLANDS-SCREENSHOTS.md#daily-driver-readiness-in-cuttlefish).
 
 [Outlands Home V4.5.5 · Trial Retest](docs/OUTLANDS-V4.5.5-TRIAL-RETEST.md) adds retry history and confirmation before resolving a blocker. [See the offline example](docs/OUTLANDS-SCREENSHOTS.md#trial-retest-in-cuttlefish).

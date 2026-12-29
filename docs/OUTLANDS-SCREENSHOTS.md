@@ -2,6 +2,16 @@
 
 The V4.2 Motorola captures show Home 0.42.0 and the native Android interface. Newer Home features are shown in disposable Cuttlefish guests.
 
+## Readiness History in Cuttlefish
+
+[Open the V4.5.7 Readiness History guide](OUTLANDS-V4.5.7-READINESS-HISTORY.md)
+
+Both images use synthetic results in an offline Cuttlefish guest. The left image shows the retest flag after reboot. The right image shows sample Camera results for two Android builds. The physical hotspot check remains pending.
+
+| Retest flag after an offline reboot | Synthetic Camera history across builds |
+| --- | --- |
+| ![Synthetic Camera retest flag after reboot](screenshots/v457-build-change.png) | ![Synthetic Camera results for two builds](screenshots/v457-camera-history.png) |
+
 ## Daily Driver Readiness in Cuttlefish
 
 [Open the V4.5.6 readiness guide](OUTLANDS-V4.5.6-DAILY-DRIVER-READINESS.md)
