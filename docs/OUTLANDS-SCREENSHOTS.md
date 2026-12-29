@@ -2,6 +2,16 @@
 
 The V4.2 Motorola captures show Home 0.42.0 and the native Android interface. Newer Home features are shown in disposable Cuttlefish guests.
 
+## Daily Driver Readiness in Cuttlefish
+
+[Open the V4.5.6 readiness guide](OUTLANDS-V4.5.6-DAILY-DRIVER-READINESS.md)
+
+Both screenshots use synthetic results in an offline guest. The physical iPhone hotspot reconnect check remains pending.
+
+| Synthetic results after an offline reboot | Synthetic result after a confirmed hotspot retry |
+| --- | --- |
+| ![Synthetic readiness statuses after reboot](screenshots/v456-readiness-reboot.png) | ![Synthetic readiness statuses after retest](screenshots/v456-readiness-retest.png) |
+
 ## Trial Retest in Cuttlefish
 
 [Record and confirm a Trial Retest in V4.5.5](OUTLANDS-V4.5.5-TRIAL-RETEST.md)
