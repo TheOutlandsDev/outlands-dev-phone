@@ -2,6 +2,14 @@
 
 The V4.2 Motorola captures show Home 0.42.0 and the native Android interface. Newer Home features are shown in disposable Cuttlefish guests.
 
+## Trial Retest in Cuttlefish
+
+[Record and confirm a Trial Retest in V4.5.5](OUTLANDS-V4.5.5-TRIAL-RETEST.md)
+
+| Failed retry keeps the blocker open | Original report and retries after an offline reboot |
+| --- | --- |
+| ![Synthetic failed retry](screenshots/v455-failed.png) | ![Synthetic resolved history](screenshots/v455-history.png) |
+
 ## Trial Review Export in Cuttlefish
 
 [Preview and save the seven-day Markdown summary in V4.5.4](OUTLANDS-V4.5.4-TRIAL-REVIEW-EXPORT.md)
