@@ -4,6 +4,8 @@
 
 <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/home.png" width="190" alt="Outlands Home with the red-wall artwork"></a> <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/tools-drawer.png" width="190" alt="Outlands tools drawer"></a>
 
+[Outlands Home V4.5.9 · Guided Alert Retest](docs/OUTLANDS-V4.5.9-GUIDED-ALERT-RETEST.md) records alert delivery while locked and preview visibility separately. [See the synthetic pilot](docs/OUTLANDS-SCREENSHOTS.md#guided-alert-retest-in-cuttlefish).
+
 [Outlands Home V4.5.8 · Readiness Card](docs/OUTLANDS-V4.5.8-READINESS-CARD.md) puts the next retest on Personal Home. [See the synthetic pilot](docs/OUTLANDS-SCREENSHOTS.md#readiness-card-in-cuttlefish).
 
 [Outlands Home V4.5.7 · Readiness History](docs/OUTLANDS-V4.5.7-READINESS-HISTORY.md) adds per-check history and retest flags after Android build changes. [See the synthetic pilot](docs/OUTLANDS-SCREENSHOTS.md#readiness-history-in-cuttlefish).

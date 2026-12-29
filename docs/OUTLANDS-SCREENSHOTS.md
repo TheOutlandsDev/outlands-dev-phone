@@ -2,6 +2,16 @@
 
 The V4.2 Motorola captures show Home 0.42.0 and the native Android interface. Newer Home features are shown in disposable Cuttlefish guests.
 
+## Guided Alert Retest in Cuttlefish
+
+[Open the V4.5.9 Guided Alert Retest guide](OUTLANDS-V4.5.9-GUIDED-ALERT-RETEST.md)
+
+Both images are from an offline Cuttlefish guest with synthetic results. The left shows the two observations before saving. The right shows both observations and the earlier fixture after reboot. “Verified on Motorola” is the fixture's status label in the guest.
+
+| Guided retest | Synthetic Alerts History after reboot |
+| --- | --- |
+| ![Guided Alert Retest with delivered and preview hidden selected](screenshots/v459-guided-alert-retest.png) | ![Alerts History with both observations and an earlier synthetic entry](screenshots/v459-alerts-history.png) |
+
 ## Readiness Card in Cuttlefish
 
 [Open the V4.5.8 Readiness Card guide](OUTLANDS-V4.5.8-READINESS-CARD.md)
