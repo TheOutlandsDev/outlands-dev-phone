@@ -2,6 +2,16 @@
 
 The V4.2 Motorola captures show Home 0.42.0 and the native Android interface. Newer Home features are shown in disposable Cuttlefish guests.
 
+## Alert Retest Drafts in Cuttlefish
+
+[Open the V4.5.11 Alert Retest Drafts guide](OUTLANDS-V4.5.11-ALERT-RETEST-DRAFTS.md)
+
+These screenshots use synthetic data in an offline Cuttlefish guest. The restored form shows both choices after Android restarted the Outlands process. The second form was reopened after discard, with all choices cleared and Save disabled.
+
+| Restored draft | Form reopened after discard |
+| --- | --- |
+| ![Guided Alert Retest with both unsaved choices restored](screenshots/v4511-restored-alert-draft.png) | ![Guided Alert Retest with no selections and Save disabled](screenshots/v4511-discarded-alert-draft.png) |
+
 ## Alert Troubleshooting in Cuttlefish
 
 [Open the V4.5.10 Alert Troubleshooting guide](OUTLANDS-V4.5.10-ALERT-TROUBLESHOOTING.md)
