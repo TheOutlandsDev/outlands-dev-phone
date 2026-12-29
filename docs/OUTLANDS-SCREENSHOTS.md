@@ -2,6 +2,16 @@
 
 The V4.2 Motorola captures show Home 0.42.0 and the native Android interface. Newer Home features are shown in disposable Cuttlefish guests.
 
+## Alert Troubleshooting in Cuttlefish
+
+[Open the V4.5.10 Alert Troubleshooting guide](OUTLANDS-V4.5.10-ALERT-TROUBLESHOOTING.md)
+
+Both images show the offline Cuttlefish pilot with synthetic results. The left image shows the new Settings shortcuts. The right shows the simulated miss, successful retry, and earlier fixture after reboot. “Verified on Motorola” is the earlier fixture’s status label in the guest.
+
+| Alert Troubleshooting | Synthetic Alerts History after reboot |
+| --- | --- |
+| ![Shortcuts to ntfy notification settings and lock-screen notification settings](screenshots/v4510-alert-troubleshooting.png) | ![Simulated missed alert and successful retry retained in Alerts History](screenshots/v4510-alert-history.png) |
+
 ## Guided Alert Retest in Cuttlefish
 
 [Open the V4.5.9 Guided Alert Retest guide](OUTLANDS-V4.5.9-GUIDED-ALERT-RETEST.md)
