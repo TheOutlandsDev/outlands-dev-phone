@@ -2,6 +2,16 @@
 
 The V4.2 Motorola captures show Home 0.42.0 and the native Android interface. Newer Home features are shown in disposable Cuttlefish guests.
 
+## Readiness Card in Cuttlefish
+
+[Open the V4.5.8 Readiness Card guide](OUTLANDS-V4.5.8-READINESS-CARD.md)
+
+These screenshots use synthetic results in an offline Cuttlefish guest. Personal Home shows the next retest after reboot, and one tap opens Alerts History.
+
+| Personal Home after an offline reboot | Synthetic Alerts History from Home |
+| --- | --- |
+| ![Synthetic Alerts retest card on Personal Home](screenshots/v458-personal-readiness-card.png) | ![Synthetic Alerts History](screenshots/v458-alerts-history.png) |
+
 ## Readiness History in Cuttlefish
 
 [Open the V4.5.7 Readiness History guide](OUTLANDS-V4.5.7-READINESS-HISTORY.md)

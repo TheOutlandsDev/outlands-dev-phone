@@ -4,6 +4,8 @@
 
 <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/home.png" width="190" alt="Outlands Home with the red-wall artwork"></a> <a href="docs/OUTLANDS-SCREENSHOTS.md"><img src="docs/screenshots/tools-drawer.png" width="190" alt="Outlands tools drawer"></a>
 
+[Outlands Home V4.5.8 · Readiness Card](docs/OUTLANDS-V4.5.8-READINESS-CARD.md) puts the next retest on Personal Home. [See the synthetic pilot](docs/OUTLANDS-SCREENSHOTS.md#readiness-card-in-cuttlefish).
+
 [Outlands Home V4.5.7 · Readiness History](docs/OUTLANDS-V4.5.7-READINESS-HISTORY.md) adds per-check history and retest flags after Android build changes. [See the synthetic pilot](docs/OUTLANDS-SCREENSHOTS.md#readiness-history-in-cuttlefish).
 
 [Outlands Home V4.5.6 · Daily Driver Readiness](docs/OUTLANDS-V4.5.6-DAILY-DRIVER-READINESS.md) adds camera, hotspot, and alert checks linked to Trial Retest. [See the synthetic pilot](docs/OUTLANDS-SCREENSHOTS.md#daily-driver-readiness-in-cuttlefish).
